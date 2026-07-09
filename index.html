@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AloneMath — AI Researcher &amp; Creative Engineer</title>
-  <meta name="description" content="Personal site of AloneMath — AI research, game development, and animation production.">
+  <title>AloneMath — AI Researcher &amp; LLM Engineer</title>
+  <meta name="description" content="Personal site of AloneMath — large language model research, agentic developer tooling, game development, and animation production.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -51,27 +51,17 @@
     <section class="hero">
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">AI Researcher · Game Developer · Animation Creator</p>
+          <p class="eyebrow">AI Researcher · LLM Engineer · Game &amp; Animation Developer</p>
           <h1>Ideas built into<br>real, working systems</h1>
           <p class="intro">
-            I explore artificial intelligence, interactive game worlds, and motion-first
-            storytelling — turning research and experimentation into practical, working software.
+            I design and train language models from the ground up, build agentic developer
+            tooling, and ship interactive game and animation projects — turning research
+            into software that actually runs.
           </p>
           <div class="hero-actions">
-            <a class="cta cta-primary" href="#projects">Get started</a>
+            <a class="cta cta-primary" href="#projects">View my work</a>
             <a class="cta cta-ghost" href="https://github.com/AloneMath" target="_blank" rel="noopener noreferrer">View on GitHub</a>
           </div>
-        </div>
-
-        <div class="hero-art" aria-hidden="true">
-          <div class="shape shape-a"></div>
-          <div class="shape shape-b"></div>
-          <div class="shape shape-c"></div>
-          <div class="shape shape-d"></div>
-          <div class="shape shape-e"></div>
-          <div class="shape-label label-one">AI</div>
-          <div class="shape-label label-two">Games</div>
-          <div class="shape-label label-three">Animation</div>
         </div>
       </div>
     </section>
@@ -80,9 +70,13 @@
       <section class="panel" id="about">
         <h2>About Me</h2>
         <p>
-          I am an artificial intelligence researcher focused on building practical systems
-          from complex ideas. My work blends math, engineering, and visual thinking, with a
-          strong interest in tools that support creativity.
+          I'm an AI researcher and engineer focused on large language models, from
+          tokenizer and pretraining pipelines to fine-tuning and evaluation. Alongside model
+          training, I build agentic developer tools — including a terminal-native coding
+          agent written in Rust — and apply the same systems thinking to interactive game
+          mechanics and motion design. My work sits at the intersection of math,
+          engineering, and craft: I care as much about a clean training loop as I do about a
+          satisfying frame of animation.
         </p>
       </section>
 
@@ -93,8 +87,8 @@
         <div class="interest-grid">
           <article class="feature-card">
             <div class="feature-icon">AI</div>
-            <h3>Artificial Intelligence</h3>
-            <p>Research, experimentation, and applied model engineering for real-world problems.</p>
+            <h3>Language Model Research</h3>
+            <p>Tokenizers, pretraining, fine-tuning, and evaluation pipelines built from scratch and at scale.</p>
           </article>
           <article class="feature-card">
             <div class="feature-icon">GD</div>
@@ -114,16 +108,75 @@
           <h2>Selected Projects</h2>
           <a class="text-link" href="https://github.com/AloneMath" target="_blank" rel="noopener noreferrer">Open GitHub profile →</a>
         </div>
-        <p class="section-intro">Latest repositories are loaded automatically from GitHub.</p>
-        <div class="project-grid" id="project-grid" aria-live="polite">
-          <article class="project-card project-placeholder">Loading repositories…</article>
+        <p class="section-intro">A few of the projects I actively build and maintain.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3><a href="https://github.com/AloneMath/ASI-Code" target="_blank" rel="noopener noreferrer">ASI Code</a></h3>
+            <p>
+              A terminal-native coding agent written in Rust, shipped as a single binary with
+              no Node.js runtime or install step. Runs the same REPL workflow against
+              DeepSeek, OpenAI, or Claude — with slash commands, an auto tool-execution loop,
+              sub-agents, MCP server support, a plugin system, and a sandboxed audit log
+              across a 60+ command surface.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Rust</span>
+              <span class="tag">Coding Agent</span>
+              <span class="tag">CLI</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3><a href="https://github.com/AloneMath/SwiftLLM" target="_blank" rel="noopener noreferrer">SwiftLLM</a></h3>
+            <p>
+              A compact, English-only LLM codebase built for fast local iteration on a single
+              GPU. Implements a complete, offline pipeline — tokenizer training and
+              evaluation, base pretraining with bits-per-byte tracking, supervised
+              fine-tuning, and local chat evaluation across GSM8K, ARC, MMLU, SmolTalk, and
+              HumanEval.
+            </p>
+            <div class="project-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">Pretraining</span>
+              <span class="tag">SFT</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3><a href="https://github.com/AloneMath/baseGPT" target="_blank" rel="noopener noreferrer">baseGPT</a></h3>
+            <p>
+              A minimal, single-file PyTorch implementation of GPT-2/GPT-3-style
+              pretraining, ported from karpathy/llm.c. No custom CUDA kernels or multi-GPU
+              orchestration — just plain torch.nn modules and standard autograd, with
+              selectable model sizes, a ClimbMix data loader, checkpointing, and MFU%
+              diagnostics matching the original implementation.
+            </p>
+            <div class="project-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">GPT-2 / GPT-3</span>
+              <span class="tag">From Scratch</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3><a href="https://github.com/AloneMath/smallGPT" target="_blank" rel="noopener noreferrer">smallGPT</a></h3>
+            <p>
+              A character-level GPT built from scratch in PyTorch and trained on
+              <em>The Wizard of Oz</em>. Walks through the full path from raw text to a
+              working Transformer — tokenization, attention, embeddings, and a 4-layer,
+              4-head model — as both a standalone training script and a step-by-step
+              notebook.
+            </p>
+            <div class="project-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">Transformer</span>
+              <span class="tag">Educational</span>
+            </div>
+          </article>
         </div>
       </section>
     </section>
 
     <footer class="foot" id="contact">
       <div class="foot-inner">
-        <p>Designed in a clean, documentation-inspired style.</p>
+        <p>Building language models, developer tools, and interactive experiences.</p>
         <div class="foot-links">
           <a class="social-link" href="mailto:nuliyue@outlook.com">
             <img class="social-icon" src="assets/icons/mail-avatar.png" alt="Mail">
@@ -137,7 +190,5 @@
       </div>
     </footer>
   </main>
-
-  <script src="script.js"></script>
 </body>
 </html>
