@@ -3,296 +3,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AloneMath — Between the Moon &amp; the Machine</title>
-  <meta name="description" content="AloneMath — language model researcher, Rust agent builder, and game engine developer. Late nights, good music, and a long arXiv reading list.">
-  <meta name="theme-color" content="#0a171c">
-  <meta property="og:title" content="AloneMath — Between the Moon &amp; the Machine">
-  <meta property="og:description" content="Language models, agents in Rust, and a game engine in the making.">
-  <meta property="og:image" content="assets/hero-bg.jpg">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a171c'/%3E%3Cpath d='M20 7a10 10 0 1 0 5 15A8 8 0 0 1 20 7z' fill='%23f3ead9'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <title>John — Relativon</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #ffffff;
+      color: #1a1a1a;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    .wrap {
+      text-align: center;
+      max-width: 640px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .header-text {
+      text-align: left;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .paper {
+      margin-top: 1.75rem;
+      padding: 1.5rem 1.75rem;
+      text-align: left;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      color: #333;
+    }
+
+    .paper-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .paper-subtitle {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .paper-meta {
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .paper-abstract {
+      margin-top: 0.75rem;
+      line-height: 1.6;
+    }
+
+    .paper-link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .role {
+      color: #555;
+      margin-bottom: 1.75rem;
+    }
+
+    ul {
+      list-style: none;
+      text-align: left;
+      display: inline-block;
+      margin: 0 auto 1.75rem;
+      padding: 0;
+    }
+
+    li {
+      margin: 0.4rem 0;
+    }
+
+    a {
+      color: #0a66c2;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .research {
+      color: #333;
+    }
+
+    .research h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .research p {
+      margin-bottom: 0.5rem;
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar" id="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="AloneMath — back to top">
-        <svg class="brand-moon" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
-          <path d="M20 5a11 11 0 1 0 6 17A9 9 0 0 1 20 5z" fill="currentColor"/>
-        </svg>
-        <span>AloneMath</span>
-      </a>
-
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-
-      <nav class="menu" id="menu" aria-label="Primary navigation">
-        <a href="#prologue"><span class="menu-num">01</span>Prologue</a>
-        <a href="#works"><span class="menu-num">02</span>Works</a>
-        <a href="#engine"><span class="menu-num">03</span>Engine</a>
-        <a href="#after-hours"><span class="menu-num">04</span>After Hours</a>
-        <a href="#contact"><span class="menu-num">05</span>Contact</a>
-      </nav>
+  <main class="wrap">
+    <div class="header">
+      <img class="avatar" src="my.jpg" alt="John" width="110" height="110">
+      <div class="header-text">
+        <h1>Hi there 👋</h1>
+        <p class="name">I'm John</p>
+      </div>
     </div>
-  </header>
 
-  <main id="top">
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-label="Introduction">
-      <canvas class="stars" id="stars" aria-hidden="true"></canvas>
-      <div class="hero-inner">
-        <p class="hero-kicker reveal">
-          <span class="dot"></span> Language Models · Agents · Game Engines
-        </p>
-        <h1 class="hero-title reveal">
-          Somewhere between<br>
-          <em>the moon &amp; the machine.</em>
-        </h1>
-        <p class="hero-lede reveal">
-          I'm <strong>AloneMath</strong>. I train language models from scratch, write
-          coding agents in Rust, and am quietly building a game engine of my own.
-          After hours: headphones on, an arXiv tab open, a Disney film queued up.
-        </p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-solid" href="#works">See the work</a>
-          <a class="btn btn-line" href="https://github.com/AloneMath" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#prologue" aria-label="Scroll to content">
-        <span>scroll</span>
-        <i></i>
-      </a>
+    <ul>
+      <li>🎵 I like Music</li>
+      <li>📘 I like reading papers on arxiv <a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">https://arxiv.org/</a></li>
+      <li>🔭 I'm currently working on AI Research</li>
+      <li>🌱 I'm currently learning AI, Physics, Math</li>
+      <li>💬 Ask me about AI, Physics, Math</li>
+      <li>😊 My GitHub Blog: <a href="https://github.com/AloneMath">https://github.com/AloneMath</a></li>  
+      <li>📫 How to reach me: <a href="mailto:nuliyue@outlook.com">nuliyue@outlook.com</a></li>
+      <li>😄 Pronouns: Hi there 👋</li>
+      <li>⚡ Fun fact: I like fun fact is 1+1=?</li>
+    </ul>
+
+    <section class="research">
+      <h2>Research</h2>
+      <p>I am interested in physics, mathematics, artificial intelligence research, pre-training, and AI safety research.</p>
+      <p>I spend a lot of my time researching Einstein's general relativity and AI safety.</p>
     </section>
 
-    <!-- ============ PROLOGUE ============ -->
-    <section class="chapter" id="prologue">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">01</span>
-        <span class="chapter-label">Prologue</span>
-      </div>
-      <div class="prologue-grid">
-        <p class="prologue-quote reveal">
-          I care as much about a clean training loop as I do about a
-          <em>well-timed frame of animation.</em>
-        </p>
-        <div class="prologue-body reveal">
-          <p>
-            My work lives where math, engineering, and craft overlap. On the research
-            side that means language models end to end — tokenizers, pretraining
-            pipelines, fine-tuning, and honest evaluation. On the building side it means
-            tools: a terminal-native coding agent, and an engine for games I want to make.
-          </p>
-          <p>
-            I like systems I can understand all the way down, which is why most of what
-            I build starts from an empty file rather than a framework.
-          </p>
-          <ul class="facts">
-            <li><span>Focus</span>LLM research &amp; training</li>
-            <li><span>Building</span>Agents in Rust · a game engine</li>
-            <li><span>Reading</span>arXiv, most nights</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ WORKS ============ -->
-    <section class="chapter" id="works">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">02</span>
-        <span class="chapter-label">Selected Works</span>
-      </div>
-
-      <ol class="works">
-        <li class="work reveal">
-          <a class="work-link" href="https://github.com/AloneMath/ASI-Code" target="_blank" rel="noopener noreferrer">
-            <span class="work-index">i.</span>
-            <div class="work-main">
-              <h3>ASI Code</h3>
-              <p>
-                A terminal-native coding agent written in Rust and shipped as a single
-                binary — no Node.js runtime, no install step. One REPL workflow across
-                DeepSeek, OpenAI, and Claude, with slash commands, an automatic
-                tool-execution loop, sub-agents, MCP servers, plugins, and a sandboxed
-                audit log across 60+ commands.
-              </p>
-              <ul class="tags"><li>Rust</li><li>Coding Agent</li><li>CLI</li><li>MCP</li></ul>
-            </div>
-            <span class="work-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="work reveal">
-          <a class="work-link" href="https://github.com/AloneMath/SwiftLLM" target="_blank" rel="noopener noreferrer">
-            <span class="work-index">ii.</span>
-            <div class="work-main">
-              <h3>SwiftLLM</h3>
-              <p>
-                A compact LLM codebase for fast iteration on a single GPU. A complete,
-                offline pipeline: tokenizer training, base pretraining tracked in
-                bits-per-byte, supervised fine-tuning, and chat evaluation across GSM8K,
-                ARC, MMLU, SmolTalk, and HumanEval.
-              </p>
-              <ul class="tags"><li>PyTorch</li><li>Pretraining</li><li>SFT</li><li>Evaluation</li></ul>
-            </div>
-            <span class="work-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="work reveal">
-          <a class="work-link" href="https://github.com/AloneMath/baseGPT" target="_blank" rel="noopener noreferrer">
-            <span class="work-index">iii.</span>
-            <div class="work-main">
-              <h3>baseGPT</h3>
-              <p>
-                A minimal, single-file PyTorch take on GPT-2/GPT-3-style pretraining,
-                ported from karpathy/llm.c. Plain <code>torch.nn</code> and autograd — no
-                custom CUDA kernels — with selectable model sizes, a ClimbMix data loader,
-                checkpointing, and MFU diagnostics that match the original.
-              </p>
-              <ul class="tags"><li>PyTorch</li><li>GPT-2 / GPT-3</li><li>From Scratch</li></ul>
-            </div>
-            <span class="work-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="work reveal">
-          <a class="work-link" href="https://github.com/AloneMath/smallGPT" target="_blank" rel="noopener noreferrer">
-            <span class="work-index">iv.</span>
-            <div class="work-main">
-              <h3>smallGPT</h3>
-              <p>
-                A character-level GPT trained on <em>The Wizard of Oz</em>. The whole road
-                from raw text to a working Transformer — tokenization, attention,
-                embeddings, a 4-layer, 4-head model — as a training script and a
-                step-by-step notebook.
-              </p>
-              <ul class="tags"><li>PyTorch</li><li>Transformer</li><li>Educational</li></ul>
-            </div>
-            <span class="work-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ============ ENGINE ============ -->
-    <section class="chapter" id="engine">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">03</span>
-        <span class="chapter-label">In the Workshop</span>
-      </div>
-
-      <article class="engine reveal">
-        <div class="engine-visual" aria-hidden="true">
-          <div class="cube">
-            <span class="face f1"></span><span class="face f2"></span>
-            <span class="face f3"></span><span class="face f4"></span>
-            <span class="face f5"></span><span class="face f6"></span>
-          </div>
-          <div class="grid-floor"></div>
-        </div>
-        <div class="engine-copy">
-          <p class="badge"><span class="pulse"></span>Private · In active development</p>
-          <h2>A game engine,<br><em>built from the ground up.</em></h2>
-          <p>
-            The project I spend the most late nights on. I'm writing my own game engine
-            from scratch — because the best way to understand how worlds are rendered,
-            simulated, and brought to life is to build every layer of one yourself.
-          </p>
-          <p class="muted">
-            The repository is private for now. It will step into the light when it's
-            ready to be played with.
-          </p>
-        </div>
-      </article>
-    </section>
-
-    <!-- ============ AFTER HOURS ============ -->
-    <section class="chapter" id="after-hours">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">04</span>
-        <span class="chapter-label">After Hours</span>
-      </div>
-      <h2 class="chapter-title reveal">What keeps me <em>company</em> at night.</h2>
-
-      <div class="hours">
-        <article class="hour hour-music reveal">
-          <div class="hour-art" aria-hidden="true">
-            <div class="vinyl"><span></span></div>
-            <div class="eq"><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
-          <p class="hour-kicker">Favorite thing · 01</p>
-          <h3>Listening to music</h3>
-          <p>
-            There is always something playing. Music sets the tempo for long training
-            runs, late-night debugging, and everything in between.
-          </p>
-          <div class="now-playing">
-            <p class="np-label">On repeat</p>
-            <p class="np-track"><em>Something Just Like This</em><span>The Chainsmokers &amp; Coldplay</span></p>
-            <button class="np-play" id="np-play" type="button"
-              data-embed="https://embed.music.apple.com/us/song/something-just-like-this/1207120448">
-              <span class="np-icon" aria-hidden="true">▶</span> Play on Apple Music
-            </button>
-            <div class="np-player" id="np-player"></div>
-          </div>
-        </article>
-
-        <article class="hour hour-arxiv reveal">
-          <div class="hour-art" aria-hidden="true">
-            <div class="paper p3"></div>
-            <div class="paper p2"></div>
-            <div class="paper p1">
-              <span class="paper-title"></span>
-              <span></span><span></span><span></span><span class="short"></span>
-              <span class="paper-eq">∇θ ℒ(θ)</span>
-            </div>
-          </div>
-          <p class="hour-kicker">Favorite thing · 02</p>
-          <h3>Reading arXiv papers</h3>
-          <p>
-            My favorite reading list refreshes every day. New ideas in language models,
-            training, and agents — read slowly, and as often as not, re-implemented.
-          </p>
-          <a class="hour-link" href="https://arxiv.org/list/cs.LG/recent" target="_blank" rel="noopener noreferrer">arxiv.org ↗</a>
-        </article>
-
-        <article class="hour hour-film reveal">
-          <div class="hour-art" aria-hidden="true">
-            <div class="baymax"><i></i><b></b><i></i></div>
-          </div>
-          <p class="hour-kicker">Always · 03</p>
-          <h3>Animated films</h3>
-          <p>
-            Disney feature animation, with <em>Big Hero 6</em> at the top of the list —
-            a story where engineering is an act of care. Great animation is proof that
-            craft and code can make people feel something.
-          </p>
-        </article>
-      </div>
-    </section>
+    <article class="paper">
+      <h2 class="paper-title">AI Safety</h2>
+      <p class="paper-subtitle">Defense-in-Depth Safety and Controlled Deployment for Advanced AI Systems</p>
+      <p class="paper-meta">Author: John</p>
+      <p class="paper-meta">November 20, 2026</p>
+      <p class="paper-abstract">
+        This paper develops a defense-in-depth framework for advanced AI systems, combining
+        capability evaluation, compute and network isolation, least privilege, continuous
+        monitoring, and staged deployment. It formalizes risk as a function of hazard probability
+        and consequence, and proposes deployment gates with measurable criteria — arguing that
+        deployment of highly capable systems should depend on verifiable risk thresholds and
+        ongoing governance, not a single sandbox or off-switch.
+      </p>
+      <a class="paper-link" href="papers/AI_Safety.pdf" target="_blank" rel="noopener noreferrer">Read the PDF ↗</a>
+    </article>
   </main>
-
-  <!-- ============ CONTACT ============ -->
-  <footer class="epilogue" id="contact">
-    <div class="epilogue-inner">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">05</span>
-        <span class="chapter-label">Epilogue</span>
-      </div>
-      <h2 class="epilogue-title reveal">
-        Have an idea worth<br><em>staying up for?</em>
-      </h2>
-      <a class="mail reveal" href="mailto:nuliyue@outlook.com">nuliyue@outlook.com</a>
-      <div class="epilogue-foot">
-        <a href="https://github.com/AloneMath" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <span>© <span id="year">2026</span> AloneMath · Made after dusk.</span>
-        <a href="#top">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
